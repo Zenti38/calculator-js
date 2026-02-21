@@ -11,7 +11,12 @@ clearbtn.addEventListener('click', () => {
 })
 const plus = document.querySelector('.plus')
 plus.addEventListener('click', () => {
-  display.value += '+'
+  if (display.value.includes('+')) {
+    return
+  } else {
+    display.value += '+'
+    // display.value = display.value + '+'
+  }
 })
 const equal = document.querySelector('.equal')
 equal.addEventListener('click', () => {
